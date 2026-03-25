@@ -1,7 +1,8 @@
 [project]
 name = "study-ai-assistant"
 version = "0.1.0"
-description = "Add your description here"
+license = { text = "MIT" }
+description = "AI-powered study assistant for generating questions and answers from educational documents."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
