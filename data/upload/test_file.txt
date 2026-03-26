@@ -1,0 +1,1 @@
+FastAPI is a modern Python framework for building APIs. It provides automatic validation through type hints and Pydantic models. It is very useful for creating maintainable backend services for real-world applications.
